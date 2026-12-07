@@ -1,0 +1,7 @@
+ai/
+bin/
+# these should not be in this directory, so exclude them
+palettes.html
+palettes.jpg
+EXAMPLES.md
+
