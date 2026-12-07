@@ -1,8 +1,3 @@
-<style scoped>
-table {
-  font-size: .9em;
-}
-</style>
 # Example Posters From Themes #\n\nExamples of poster outputs for the themes in this collection
 
 ## Examples
@@ -142,4 +137,4 @@ Programs used to create posters:
   - `go run . --city "London" --country "United Kingdom" -d 15000 --mirror europe --quality standard -H 8 -W 8 --all-themes --themes-dir ../maptoposter-themes/themes --output-dir ../maptoposter-themes/sources/go/`
   - `go run . --city "Marseille" --country France -d 15000 --mirror europe --quality web      -H 8 -W 8 --all-themes --themes-dir ../maptoposter-themes/themes --output-dir ../maptoposter-themes/sources/go/`
   - `go run . --city "Marseille" --country France -d 15000 --mirror europe --quality standard -H 8 -W 8 --all-themes --themes-dir ../maptoposter-themes/themes --output-dir ../maptoposter-themes/sources/go/`
-* Updated: 2026/12/06 21:44:02 PST\n
+* Updated: 2026/12/06 21:51:18 PST\n
