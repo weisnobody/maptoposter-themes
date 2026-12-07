@@ -1,0 +1,16 @@
+{
+  "name": "Steel Metropolis",
+  "description": "Cold slate and concrete greys for a modern cityscape aesthetic",
+  "bg": "#334155",
+  "text": "#F1F5F9",
+  "gradient_color": "#334155",
+  "water": "#1E293B",
+  "parks": "#475569",
+  "road_motorway": "#FFFFFF",
+  "road_primary": "#E2E8F0",
+  "road_secondary": "#CBD5E1",
+  "road_tertiary": "#94A3B8",
+  "road_residential": "#64748B",
+  "road_default": "#CBD5E1",
+  "route": "#F97316"
+}

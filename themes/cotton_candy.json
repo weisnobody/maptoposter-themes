@@ -1,0 +1,17 @@
+{
+  "name": "Cotton Candy",
+  "description": "Cotton Candy",
+  "bg": "#FFF5F8",
+  "text": "#6E5A7E",
+  "gradient_color": "#FFF5F8",
+  "water": "#D0EFFF",
+  "parks": "#E0FBEF",
+  "road_motorway": "#B39DDB",
+  "road_primary": "#CE93D8",
+  "road_secondary": "#F48FB1",
+  "road_tertiary": "#FCE4EC",
+  "road_residential": "#FFFFFF",
+  "road_default": "#FCE4EC",
+  "poi_color": "#FF9EC7",
+  "poi_icon_color": "#3D2E4D"
+}

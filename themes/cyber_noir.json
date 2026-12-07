@@ -1,0 +1,16 @@
+{
+    "name": "Cyber Noir",
+    "description": "Dark background with vibrant neon stripe palette",
+    "bg": "#0B0B16",
+    "text": "#00E5E5",
+    "gradient_color": "#0B0B16",
+    "water": "#071020",
+    "parks": "#111122",
+    "road_motorway": "#FF2AE6",
+    "road_primary": "#00E5FF",
+    "road_secondary": "#00BEBE",
+    "road_tertiary": "#008F95",
+    "road_residential": "#005E66",
+    "road_default": "#008F95",
+    "route": "#EAB308"
+}

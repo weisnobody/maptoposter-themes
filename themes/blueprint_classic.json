@@ -1,0 +1,16 @@
+{
+  "name": "Blueprint Classic",
+  "description": "Technical cyanotype style for an architectural, engineered feel",
+  "bg": "#1E3A8A",
+  "text": "#DBEAFE",
+  "gradient_color": "#1E3A8A",
+  "water": "#172554",
+  "parks": "#1E40AF",
+  "road_motorway": "#FFFFFF",
+  "road_primary": "#BFDBFE",
+  "road_secondary": "#93C5FD",
+  "road_tertiary": "#60A5FA",
+  "road_residential": "#3B82F6",
+  "road_default": "#93C5FD",
+  "route": "#FACC15"
+}

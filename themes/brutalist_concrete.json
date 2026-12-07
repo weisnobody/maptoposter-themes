@@ -1,0 +1,17 @@
+{
+  "name": "Brutalist Concrete",
+  "description": "Brutalist Concrete",
+  "bg": "#D6D6D6",
+  "text": "#1A1A1A",
+  "gradient_color": "#D6D6D6",
+  "water": "#A0A0A0",
+  "parks": "#C0C0C0",
+  "road_motorway": "#FF4500",
+  "road_primary": "#2D2D2D",
+  "road_secondary": "#555555",
+  "road_tertiary": "#888888",
+  "road_residential": "#B0B0B0",
+  "road_default": "#888888",
+  "poi_color": "#FFD700",
+  "poi_icon_color": "#1A1A1A"
+}

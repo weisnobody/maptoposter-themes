@@ -1,0 +1,16 @@
+{
+    "name": "Copper Patina",
+    "description": "Aged bronze and oxidized turquoise for a weathered metal look",
+    "bg": "#134E4A",
+    "text": "#CCFBF1",
+    "gradient_color": "#E8F0F0",
+    "water": "#042F2E",
+    "parks": "#0F766E",
+    "road_motorway": "#2DD4BF",
+    "road_primary": "#99F6E4",
+    "road_secondary": "#B45309",
+    "road_tertiary": "#D97706",
+    "road_residential": "#115E59",
+    "road_default": "#2DD4BF",
+    "route": "#FACC15"
+}

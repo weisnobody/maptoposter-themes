@@ -1,0 +1,16 @@
+{
+  "name": "Solar Flare",
+  "description": "High-energy oranges and blacks inspired by sunspots",
+  "bg": "#000000",
+  "text": "#FB923C",
+  "gradient_color": "#000000",
+  "water": "#1C1917",
+  "parks": "#292524",
+  "road_motorway": "#F97316",
+  "road_primary": "#FB923C",
+  "road_secondary": "#EA580C",
+  "road_tertiary": "#9A3412",
+  "road_residential": "#44403C",
+  "road_default": "#EA580C",
+  "route": "#22D3EE"
+}

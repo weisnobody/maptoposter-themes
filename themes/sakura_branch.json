@@ -1,0 +1,17 @@
+{
+  "name": "Sakura Branch",
+  "description": "Sakura Branch",
+  "bg": "#FFFFFF",
+  "text": "#4A4A4A",
+  "gradient_color": "#FFFFFF",
+  "water": "#F0F8FF",
+  "parks": "#F5F5F5",
+  "road_motorway": "#FFB7C5",
+  "road_primary": "#8E8E8E",
+  "road_secondary": "#B0B0B0",
+  "road_tertiary": "#D3D3D3",
+  "road_residential": "#F0F0F0",
+  "road_default": "#D3D3D3",
+  "poi_color": "#FF1493",
+  "poi_icon_color": "#FDF2F7"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Buildings - Blueprint Lite",
+  "description": "Buildings-first styling with minimal supporting layers.",
+  "bg": "#FAFAF9",
+  "text": "#111827",
+  "gradient_color": "#FAFAF9",
+  "water": "#E0F2FE",
+  "parks": "#DCFCE7",
+  "road_motorway": "#111827",
+  "road_primary": "#4B5563",
+  "road_secondary": "#9CA3AF",
+  "road_tertiary": "#9CA3AF",
+  "road_residential": "#FAFAF9",
+  "road_default": "#FAFAF9"
+}

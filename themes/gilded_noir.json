@@ -1,0 +1,17 @@
+{
+  "name": "Gilded Noir",
+  "description": "Gilded Noir",
+  "bg": "#121212",
+  "text": "#E5C100",
+  "gradient_color": "#121212",
+  "water": "#0D0D0D",
+  "parks": "#1F1F1F",
+  "road_motorway": "#FFD700",
+  "road_primary": "#C5A059",
+  "road_secondary": "#8E793E",
+  "road_tertiary": "#635634",
+  "road_residential": "#3D3728",
+  "road_default": "#635634",
+  "poi_color": "#FFFAF0",
+  "poi_icon_color": "#1B1606"
+}

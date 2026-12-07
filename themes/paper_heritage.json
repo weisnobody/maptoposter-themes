@@ -1,0 +1,16 @@
+{
+  "name": "Paper Heritage",
+  "description": "Soft sepia tones and inked roads for vintage prints",
+  "bg": "#FBF6EE",
+  "text": "#3B2F2F",
+  "gradient_color": "#FBF6EE",
+  "water": "#EAE2D6",
+  "parks": "#F5E9D4",
+  "road_motorway": "#7A4B2D",
+  "road_primary": "#9A6B3A",
+  "road_secondary": "#B77A3A",
+  "road_tertiary": "#D29A55",
+  "road_residential": "#F1E2CF",
+  "road_default": "#B77A3A",
+  "route": "#3B82F6"
+}

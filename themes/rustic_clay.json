@@ -1,0 +1,16 @@
+{
+  "name": "Rustic Clay",
+  "description": "Earthy reds and warm oranges - sun-baked urban style",
+  "bg": "#FFF7ED",
+  "text": "#7C2D12",
+  "gradient_color": "#FFF7ED",
+  "water": "#FFEDD5",
+  "parks": "#FED7AA",
+  "road_motorway": "#9A3412",
+  "road_primary": "#C2410C",
+  "road_secondary": "#EA580C",
+  "road_tertiary": "#F97316",
+  "road_residential": "#FB923C",
+  "road_default": "#EA580C",
+  "route": "#3B82F6"
+}

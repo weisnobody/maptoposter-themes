@@ -1,0 +1,17 @@
+{
+  "name": "Matcha Latte",
+  "description": "Matcha Latte",
+  "bg": "#F1F5E8",
+  "text": "#3E4C33",
+  "gradient_color": "#F1F5E8",
+  "water": "#C8D9B6",
+  "parks": "#DCE5D1",
+  "road_motorway": "#597D35",
+  "road_primary": "#719554",
+  "road_secondary": "#A1C181",
+  "road_tertiary": "#BFD8AF",
+  "road_residential": "#FFFFFF",
+  "road_default": "#BFD8AF",
+  "poi_color": "#81B622",
+  "poi_icon_color": "#33402A"
+}

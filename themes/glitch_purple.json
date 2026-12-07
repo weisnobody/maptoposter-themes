@@ -1,0 +1,17 @@
+{
+  "name": "Glitch Purple",
+  "description": "Glitch Purple",
+  "bg": "#2B0032",
+  "text": "#32FF7E",
+  "gradient_color": "#2B0032",
+  "water": "#1A0020",
+  "parks": "#3B0045",
+  "road_motorway": "#32FF7E",
+  "road_primary": "#7158E2",
+  "road_secondary": "#CD84F1",
+  "road_tertiary": "#4B0082",
+  "road_residential": "#1A0020",
+  "road_default": "#4B0082",
+  "poi_color": "#FF0055",
+  "poi_icon_color": "#1C0024"
+}

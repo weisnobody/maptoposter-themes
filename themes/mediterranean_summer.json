@@ -1,0 +1,17 @@
+{
+  "name": "Mediterranean Summer",
+  "description": "Mediterranean Summer",
+  "bg": "#FFFFFF",
+  "text": "#005F73",
+  "gradient_color": "#FFFFFF",
+  "water": "#008BB9",
+  "parks": "#94D2BD",
+  "road_motorway": "#EE9B00",
+  "road_primary": "#CA6702",
+  "road_secondary": "#BB3E03",
+  "road_tertiary": "#AE2012",
+  "road_residential": "#9B2226",
+  "road_default": "#AE2012",
+  "poi_color": "#FFD100",
+  "poi_icon_color": "#003D49"
+}

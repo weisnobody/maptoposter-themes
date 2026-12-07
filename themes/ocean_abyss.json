@@ -1,0 +1,17 @@
+{
+  "name": "Ocean Abyss",
+  "description": "Ocean Abyss",
+  "bg": "#020817",
+  "text": "#00D1FF",
+  "gradient_color": "#020817",
+  "water": "#01050D",
+  "parks": "#04142B",
+  "road_motorway": "#00E5FF",
+  "road_primary": "#00A3B5",
+  "road_secondary": "#007A8A",
+  "road_tertiary": "#004D57",
+  "road_residential": "#00282E",
+  "road_default": "#004D57",
+  "poi_color": "#FFFFFF",
+  "poi_icon_color": "#03121F"
+}

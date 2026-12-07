@@ -1,0 +1,16 @@
+{
+  "name": "Forest Shadow",
+  "description": "Moody, deep evergreen tones with misty highlights",
+  "bg": "#052E16",
+  "text": "#ECFDF5",
+  "gradient_color": "#052E16",
+  "water": "#022C22",
+  "parks": "#064E3B",
+  "road_motorway": "#10B981",
+  "road_primary": "#34D399",
+  "road_secondary": "#059669",
+  "road_tertiary": "#047857",
+  "road_residential": "#064E3B",
+  "road_default": "#059669",
+  "route": "#EF4444"
+}

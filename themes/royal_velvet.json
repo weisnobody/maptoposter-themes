@@ -1,0 +1,16 @@
+{
+  "name": "Royal Velvet",
+  "description": "Deep regal purples paired with rich metallic gold",
+  "bg": "#2E1065",
+  "text": "#FEF08A",
+  "gradient_color": "#2E1065",
+  "water": "#1E1B4B",
+  "parks": "#4C1D95",
+  "road_motorway": "#EAB308",
+  "road_primary": "#FACC15",
+  "road_secondary": "#A855F7",
+  "road_tertiary": "#C084FC",
+  "road_residential": "#581C87",
+  "road_default": "#A855F7",
+  "route": "#22D3EE"
+}

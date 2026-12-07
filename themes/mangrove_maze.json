@@ -1,0 +1,16 @@
+{
+  "name": "Mangrove Maze",
+  "description": "Murky swamp tones and brackish water for coastal wetlands",
+  "bg": "#111827",
+  "text": "#A7F3D0",
+  "gradient_color": "#111827",
+  "water": "#0F172A",
+  "parks": "#065F46",
+  "road_motorway": "#84CC16",
+  "road_primary": "#65A30D",
+  "road_secondary": "#4D7C0F",
+  "road_tertiary": "#3F6212",
+  "road_residential": "#1A2E05",
+  "road_default": "#4D7C0F",
+  "route": "#F472B6"
+}

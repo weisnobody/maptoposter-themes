@@ -1,0 +1,16 @@
+{
+  "name": "Arid Canyon",
+  "description": "Dusty ochre and sun-scorched earth tones for desert landscapes",
+  "bg": "#FFFBEB",
+  "text": "#451A03",
+  "gradient_color": "#FFFBEB",
+  "water": "#EAB308",
+  "parks": "#FEF3C7",
+  "road_motorway": "#9A3412",
+  "road_primary": "#C2410C",
+  "road_secondary": "#EA580C",
+  "road_tertiary": "#F97316",
+  "road_residential": "#FDE68A",
+  "road_default": "#EA580C",
+  "route": "#22D3EE"
+}

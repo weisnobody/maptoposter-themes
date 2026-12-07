@@ -1,0 +1,17 @@
+{
+  "name": "Sulfur \u0026 Slate",
+  "description": "Sulfur \u0026 Slate",
+  "bg": "#222222",
+  "text": "#FFD700",
+  "gradient_color": "#222222",
+  "water": "#1A1A1A",
+  "parks": "#2A2A2A",
+  "road_motorway": "#FFD700",
+  "road_primary": "#C0C0C0",
+  "road_secondary": "#808080",
+  "road_tertiary": "#505050",
+  "road_residential": "#333333",
+  "road_default": "#505050",
+  "poi_color": "#FFFFFF",
+  "poi_icon_color": "#1A1A1A"
+}

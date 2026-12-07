@@ -1,0 +1,16 @@
+{
+  "name": "Riverine Flow",
+  "description": "Cool aquas and deep teals emphasizing the movement of water",
+  "bg": "#ECFEFF",
+  "text": "#083344",
+  "gradient_color": "#ECFEFF",
+  "water": "#06B6D4",
+  "parks": "#CFFAFE",
+  "road_motorway": "#0E7490",
+  "road_primary": "#22D3EE",
+  "road_secondary": "#67E8F9",
+  "road_tertiary": "#A5F3FC",
+  "road_residential": "#E0F2FE",
+  "road_default": "#22D3EE",
+  "route": "#F97316"
+}

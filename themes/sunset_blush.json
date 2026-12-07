@@ -1,0 +1,16 @@
+{
+  "name": "Sunset Blush",
+  "description": "Warm pinks and corals mimicking a coastal sunset",
+  "bg": "#FFF5F7",
+  "text": "#6B1226",
+  "gradient_color": "#FFF5F7",
+  "water": "#FFE4E6",
+  "parks": "#FFD6E0",
+  "road_motorway": "#FF7A59",
+  "road_primary": "#FF6B6B",
+  "road_secondary": "#FF8FA3",
+  "road_tertiary": "#FFB4C6",
+  "road_residential": "#FFECEC",
+  "road_default": "#FF6B6B",
+  "route": "#10B981"
+}

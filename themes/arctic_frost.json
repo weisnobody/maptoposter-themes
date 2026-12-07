@@ -1,0 +1,16 @@
+{
+  "name": "Arctic Frost",
+  "description": "Pale blues and crisp whites for a frozen landscape look",
+  "bg": "#F0F9FF",
+  "text": "#0C4A6E",
+  "gradient_color": "#F0F9FF",
+  "water": "#BAE6FD",
+  "parks": "#E0F2FE",
+  "road_motorway": "#0EA5E9",
+  "road_primary": "#38BDF8",
+  "road_secondary": "#7DD3FC",
+  "road_tertiary": "#BAE6FD",
+  "road_residential": "#E0F2FE",
+  "road_default": "#7DD3FC",
+  "route": "#F97316"
+}

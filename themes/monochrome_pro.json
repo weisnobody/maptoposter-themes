@@ -1,0 +1,16 @@
+{
+  "name": "Monochrome Pro",
+  "description": "Balanced greyscale for professional architectural maps",
+  "bg": "#FFFFFF",
+  "text": "#18181B",
+  "gradient_color": "#FFFFFF",
+  "water": "#F4F4F5",
+  "parks": "#E4E4E7",
+  "road_motorway": "#18181B",
+  "road_primary": "#3F3F46",
+  "road_secondary": "#52525B",
+  "road_tertiary": "#71717A",
+  "road_residential": "#A1A1AA",
+  "road_default": "#52525B",
+  "route": "#EF4444"
+}

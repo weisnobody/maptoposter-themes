@@ -1,0 +1,17 @@
+{
+  "name": "Terra Clay",
+  "description": "Terra Clay",
+  "bg": "#FFF8F2",
+  "text": "#7A3E3E",
+  "gradient_color": "#FFF8F2",
+  "water": "#E0DAD5",
+  "parks": "#E8E2DD",
+  "road_motorway": "#A0522D",
+  "road_primary": "#BC8F8F",
+  "road_secondary": "#CD853F",
+  "road_tertiary": "#D2B48C",
+  "road_residential": "#EADBC8",
+  "road_default": "#D2B48C",
+  "poi_color": "#D2691E",
+  "poi_icon_color": "#FCF3EA"
+}

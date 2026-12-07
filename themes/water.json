@@ -1,0 +1,15 @@
+{
+  "name": "Water - Deep Blue",
+  "description": "Water-first styling with strong coastlines and subtle land detail.",
+  "bg": "#F7FBFF",
+  "text": "#0B1F3B",
+  "gradient_color": "#F7FBFF",
+  "water": "#0B3D91",
+  "parks": "#D1FAE5",
+  "road_motorway": "#0B1F3B",
+  "road_primary": "#1E3A8A",
+  "road_secondary": "#6B92C7",
+  "road_tertiary": "#6B92C7",
+  "road_residential": "#F7FBFF",
+  "road_default": "#F7FBFF"
+}

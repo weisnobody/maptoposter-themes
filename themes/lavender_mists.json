@@ -1,0 +1,17 @@
+{
+  "name": "Lavender Mists",
+  "description": "Lavender Mist",
+  "bg": "#F5F3F7",
+  "text": "#5B4D84",
+  "gradient_color": "#F5F3F7",
+  "water": "#E0E1F0",
+  "parks": "#E8F0E8",
+  "road_motorway": "#5B4D84",
+  "road_primary": "#7B6E9F",
+  "road_secondary": "#9D92BD",
+  "road_tertiary": "#BEB7D8",
+  "road_residential": "#DFDBED",
+  "road_default": "#BEB7D8",
+  "poi_color": "#312651",
+  "poi_icon_color": "#FAF8FC"
+}

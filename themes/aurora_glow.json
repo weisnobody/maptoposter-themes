@@ -1,0 +1,16 @@
+{
+  "name": "Aurora Glow",
+  "description": "Iridescent greens and pinks inspired by northern lights",
+  "bg": "#071428",
+  "text": "#E6FFF7",
+  "gradient_color": "#071428",
+  "water": "#0EA5A5",
+  "parks": "#9EEAD6",
+  "road_motorway": "#7CF9D2",
+  "road_primary": "#5EEAD4",
+  "road_secondary": "#3BD6B6",
+  "road_tertiary": "#2FAF95",
+  "road_residential": "#1F7F6A",
+  "road_default": "#3BD6B6",
+  "route": "#F472B6"
+}

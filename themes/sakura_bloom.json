@@ -1,0 +1,16 @@
+{
+  "name": "Sakura Bloom",
+  "description": "Soft cherry blossom pinks and delicate cream tones",
+  "bg": "#FFF1F2",
+  "text": "#881337",
+  "gradient_color": "#FFF1F2",
+  "water": "#FFE4E6",
+  "parks": "#FBCFE8",
+  "road_motorway": "#FB7185",
+  "road_primary": "#FDA4AF",
+  "road_secondary": "#F9A8D4",
+  "road_tertiary": "#F472B6",
+  "road_residential": "#FFF5F7",
+  "road_default": "#F9A8D4",
+  "route": "#10B981"
+}

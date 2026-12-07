@@ -1,0 +1,17 @@
+{
+  "name": "Red Alert",
+  "description": "Red Alert",
+  "bg": "#0A0A0A",
+  "text": "#FF0000",
+  "gradient_color": "#0A0A0A",
+  "water": "#000000",
+  "parks": "#151515",
+  "road_motorway": "#FF0000",
+  "road_primary": "#B30000",
+  "road_secondary": "#800000",
+  "road_tertiary": "#4D0000",
+  "road_residential": "#2A2A2A",
+  "road_default": "#4D0000",
+  "poi_color": "#FFFFFF",
+  "poi_icon_color": "#160606"
+}

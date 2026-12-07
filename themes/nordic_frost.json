@@ -1,0 +1,17 @@
+{
+  "name": "Nordic Frost",
+  "description": "Nordic Frost",
+  "bg": "#F0F4F7",
+  "text": "#2C3E50",
+  "gradient_color": "#F0F4F7",
+  "water": "#D1EAF0",
+  "parks": "#E2E9E1",
+  "road_motorway": "#2C3E50",
+  "road_primary": "#5D6D7E",
+  "road_secondary": "#85929E",
+  "road_tertiary": "#AEB6BF",
+  "road_residential": "#D6DBDF",
+  "road_default": "#AEB6BF",
+  "poi_color": "#00A8E8",
+  "poi_icon_color": "#F4F9FC"
+}

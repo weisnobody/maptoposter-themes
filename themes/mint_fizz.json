@@ -1,0 +1,16 @@
+{
+  "name": "Mint Fizz",
+  "description": "Fresh minty pastels for a calm, modern map",
+  "bg": "#F4FFFB",
+  "text": "#09332A",
+  "gradient_color": "#F4FFFB",
+  "water": "#DFFCF4",
+  "parks": "#CCFBF1",
+  "road_motorway": "#34D399",
+  "road_primary": "#6EE7B7",
+  "road_secondary": "#4ADE80",
+  "road_tertiary": "#86EFAC",
+  "road_residential": "#D1FAE5",
+  "road_default": "#4ADE80",
+  "route": "#EF4444"
+}

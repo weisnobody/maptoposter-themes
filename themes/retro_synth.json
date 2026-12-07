@@ -1,0 +1,16 @@
+{
+  "name": "Retro Synth",
+  "description": "80s outrun aesthetic with neon magentas and electric blues",
+  "bg": "#1A0B2E",
+  "text": "#FF00FF",
+  "gradient_color": "#1A0B2E",
+  "water": "#2D0052",
+  "parks": "#4C1D95",
+  "road_motorway": "#FF00FF",
+  "road_primary": "#00FFFF",
+  "road_secondary": "#BD00FF",
+  "road_tertiary": "#7000FF",
+  "road_residential": "#4B0082",
+  "road_default": "#BD00FF",
+  "route": "#FFFF00"
+}

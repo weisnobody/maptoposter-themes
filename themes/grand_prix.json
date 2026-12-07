@@ -1,0 +1,19 @@
+{
+  "name": "Grand Prix Dark",
+  "description": "High-contrast racing theme with midnight navy background and vibrant red track",
+  "bg": "#1A1D26",
+  "text": "#FFFFFF",
+  "gradient_color": "#12141C",
+  "water": "#0D0F14",
+  "parks": "#252A36",
+  "road_motorway": "#E6EBF0",
+  "road_primary": "#E2E7EC",
+  "road_secondary": "#DCE1E6",
+  "road_tertiary": "#D7DCE0",
+  "road_residential": "#D4D9DE",
+  "road_default": "#D4D9DE",
+  "road_raceway": "#FF2D2D",
+  "rail_default": "#3D4455",
+  "railway": "#3D4455",
+  "aeroway": "#F0F1F4"
+}

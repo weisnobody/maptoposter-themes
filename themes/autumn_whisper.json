@@ -1,0 +1,16 @@
+{
+  "name": "Autumn Whisper",
+  "description": "Burned oranges and deep ochre tints of fallen leaves",
+  "bg": "#451A03",
+  "text": "#FEF3C7",
+  "gradient_color": "#451A03",
+  "water": "#78350F",
+  "parks": "#92400E",
+  "road_motorway": "#F59E0B",
+  "road_primary": "#FBBF24",
+  "road_secondary": "#FCD34D",
+  "road_tertiary": "#FDE68A",
+  "road_residential": "#FEF3C7",
+  "road_default": "#FBBF24",
+  "route": "#3B82F6"
+}

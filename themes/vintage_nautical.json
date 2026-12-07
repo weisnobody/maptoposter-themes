@@ -1,0 +1,17 @@
+{
+  "name": "Vintage Nautical",
+  "description": "Vintage Nautical",
+  "bg": "#E8DCC4",
+  "text": "#1B3B5A",
+  "gradient_color": "#E8DCC4",
+  "water": "#B4C4D0",
+  "parks": "#C8D1B7",
+  "road_motorway": "#1B3B5A",
+  "road_primary": "#3E5C76",
+  "road_secondary": "#748CAB",
+  "road_tertiary": "#A2ABB5",
+  "road_residential": "#C5CCD3",
+  "road_default": "#A2ABB5",
+  "poi_color": "#A61C1C",
+  "poi_icon_color": "#F9F2E2"
+}

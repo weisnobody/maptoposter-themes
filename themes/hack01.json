@@ -1,0 +1,15 @@
+{
+  "name": "Hack 01",
+  "description": "Vintage parchment map with terracotta roads, steel-blue water, and sage parks",
+  "bg": "#F6F0E3",
+  "text": "#7C3F20",
+  "gradient_color": "#F6F0E3",
+  "water": "#5F91A6",
+  "parks": "#D8DEC2",
+  "road_motorway": "#82401F",
+  "road_primary": "#A25836",
+  "road_secondary": "#BD7960",
+  "road_tertiary": "#D4A18C",
+  "road_residential": "#E5CCBD",
+  "road_default": "#D4A18C"
+}

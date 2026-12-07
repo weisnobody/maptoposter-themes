@@ -1,0 +1,16 @@
+{
+  "name": "Ancient Woodland",
+  "description": "Deep forest greens and mossy textures for a lush canopy feel",
+  "bg": "#064E3B",
+  "text": "#D1FAE5",
+  "gradient_color": "#064E3B",
+  "water": "#022C22",
+  "parks": "#14532D",
+  "road_motorway": "#FDE047",
+  "road_primary": "#A7F3D0",
+  "road_secondary": "#34D399",
+  "road_tertiary": "#10B981",
+  "road_residential": "#065F46",
+  "road_default": "#34D399",
+  "route": "#EF4444"
+}

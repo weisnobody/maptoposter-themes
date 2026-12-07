@@ -1,0 +1,16 @@
+{
+  "name": "Desert Mirage",
+  "description": "Sun-bleached sands and warm terracotta tones",
+  "bg": "#FEF3C7",
+  "text": "#92400E",
+  "gradient_color": "#FEF3C7",
+  "water": "#FDE68A",
+  "parks": "#FCD34D",
+  "road_motorway": "#B45309",
+  "road_primary": "#D97706",
+  "road_secondary": "#F59E0B",
+  "road_tertiary": "#FB7185",
+  "road_residential": "#FFEDD5",
+  "road_default": "#F59E0B",
+  "route": "#3B82F6"
+}

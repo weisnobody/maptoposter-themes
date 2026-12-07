@@ -1,0 +1,15 @@
+{
+  "name": "Green Spaces - Emerald",
+  "description": "Parks-first styling with subtle roads and water.",
+  "bg": "#F6FBF4",
+  "text": "#0F172A",
+  "gradient_color": "#F6FBF4",
+  "water": "#B9D7EA",
+  "parks": "#2F855A",
+  "road_motorway": "#0F172A",
+  "road_primary": "#334155",
+  "road_secondary": "#64748B",
+  "road_tertiary": "#64748B",
+  "road_residential": "#F6FBF4",
+  "road_default": "#F6FBF4"
+}

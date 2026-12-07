@@ -1,0 +1,15 @@
+{
+  "name": "Road Network - Classic",
+  "description": "Road hierarchy in grayscale with subtle land features.",
+  "bg": "#FFFFFF",
+  "text": "#111827",
+  "gradient_color": "#FFFFFF",
+  "water": "#D1D5DB",
+  "parks": "#E5E7EB",
+  "road_motorway": "#111827",
+  "road_primary": "#374151",
+  "road_secondary": "#6B7280",
+  "road_tertiary": "#6B7280",
+  "road_residential": "#FFFFFF",
+  "road_default": "#FFFFFF"
+}

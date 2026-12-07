@@ -1,0 +1,17 @@
+{
+  "name": "Solarized Dark",
+  "description": "Solarized Dark",
+  "bg": "#002B36",
+  "text": "#839496",
+  "gradient_color": "#002B36",
+  "water": "#073642",
+  "parks": "#586E75",
+  "road_motorway": "#CB4B16",
+  "road_primary": "#B58900",
+  "road_secondary": "#859900",
+  "road_tertiary": "#93A1A1",
+  "road_residential": "#073642",
+  "road_default": "#93A1A1",
+  "poi_color": "#268BD2",
+  "poi_icon_color": "#03191F"
+}

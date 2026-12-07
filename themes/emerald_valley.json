@@ -1,0 +1,16 @@
+{
+  "name": "Emerald Valley",
+  "description": "Lush mossy greens and deep forest tones",
+  "bg": "#022C22",
+  "text": "#D1FAE5",
+  "gradient_color": "#022C22",
+  "water": "#064E3B",
+  "parks": "#065F46",
+  "road_motorway": "#10B981",
+  "road_primary": "#34D399",
+  "road_secondary": "#059669",
+  "road_tertiary": "#047857",
+  "road_residential": "#064E3B",
+  "road_default": "#059669",
+  "route": "#F97316"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Royal Velvets",
+  "description": "Royal Velvet",
+  "bg": "#2D1B33",
+  "text": "#E0E0E0",
+  "gradient_color": "#2D1B33",
+  "water": "#1F1224",
+  "parks": "#3A2B42",
+  "road_motorway": "#C0C0C0",
+  "road_primary": "#A8A8A8",
+  "road_secondary": "#888888",
+  "road_tertiary": "#666666",
+  "road_residential": "#4A3B52",
+  "road_default": "#666666",
+  "poi_color": "#E0115F",
+  "poi_icon_color": "#F4EFF4"
+}

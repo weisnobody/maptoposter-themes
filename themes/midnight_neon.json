@@ -1,0 +1,16 @@
+{
+  "name": "Midnight Neon",
+  "description": "Black ink nights with neon accents for dramatic contrast",
+  "bg": "#030014",
+  "text": "#EAF7FF",
+  "gradient_color": "#030014",
+  "water": "#062A66",
+  "parks": "#1B2B3B",
+  "road_motorway": "#00F5A0",
+  "road_primary": "#00E5FF",
+  "road_secondary": "#FF00C8",
+  "road_tertiary": "#9B7CFF",
+  "road_residential": "#6EE7B7",
+  "road_default": "#00E5FF",
+  "route": "#FFFF00"
+}

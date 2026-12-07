@@ -1,0 +1,16 @@
+{
+  "name": "Charcoal Sketch",
+  "description": "The look of graphite on textured heavy-grain paper",
+  "bg": "#E5E7EB",
+  "text": "#1F2937",
+  "gradient_color": "#E5E7EB",
+  "water": "#D1D5DB",
+  "parks": "#9CA3AF",
+  "road_motorway": "#111827",
+  "road_primary": "#374151",
+  "road_secondary": "#4B5563",
+  "road_tertiary": "#6B7280",
+  "road_residential": "#F3F4F6",
+  "road_default": "#4B5563",
+  "route": "#EF4444"
+}

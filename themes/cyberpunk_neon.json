@@ -1,0 +1,17 @@
+{
+  "name": "Cyberpunk Neon",
+  "description": "Cyberpunk Neon",
+  "bg": "#0D0221",
+  "text": "#00F2FF",
+  "gradient_color": "#0D0221",
+  "water": "#0F0535",
+  "parks": "#1A1B41",
+  "road_motorway": "#FF00FF",
+  "road_primary": "#00F2FF",
+  "road_secondary": "#7000FF",
+  "road_tertiary": "#4B0082",
+  "road_residential": "#241744",
+  "road_default": "#4B0082",
+  "poi_color": "#CCFF00",
+  "poi_icon_color": "#150A2E"
+}

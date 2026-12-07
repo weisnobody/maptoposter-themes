@@ -1,0 +1,16 @@
+{
+  "name": "Volcanic Ash",
+  "description": "Deep charcoal and glowing embers - high drama style",
+  "bg": "#1C1917",
+  "text": "#FAFAF9",
+  "gradient_color": "#1C1917",
+  "water": "#0C0A09",
+  "parks": "#292524",
+  "road_motorway": "#EF4444",
+  "road_primary": "#F87171",
+  "road_secondary": "#B91C1C",
+  "road_tertiary": "#7F1D1D",
+  "road_residential": "#450A0A",
+  "road_default": "#B91C1C",
+  "route": "#FACC15"
+}

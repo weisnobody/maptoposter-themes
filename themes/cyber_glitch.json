@@ -1,0 +1,16 @@
+{
+  "name": "Cyber Glitch",
+  "description": "Electric purples and neon yellows for a digital future",
+  "bg": "#2E1065",
+  "text": "#F0ABFC",
+  "gradient_color": "#2E1065",
+  "water": "#4C1D95",
+  "parks": "#581C87",
+  "road_motorway": "#FACC15",
+  "road_primary": "#EAB308",
+  "road_secondary": "#A855F7",
+  "road_tertiary": "#C084FC",
+  "road_residential": "#D8B4FE",
+  "road_default": "#A855F7",
+  "route": "#22D3EE"
+}

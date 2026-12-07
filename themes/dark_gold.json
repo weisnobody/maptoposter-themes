@@ -1,0 +1,16 @@
+{
+  "name": "Dark Gold",
+  "description": "Luxurious dark background with warm gold accents",
+  "bg": "#0B0A09",
+  "text": "#F6E7C1",
+  "gradient_color": "#0B0A09",
+  "water": "#061022",
+  "parks": "#26221A",
+  "road_motorway": "#D4AF37",
+  "road_primary": "#E6C07A",
+  "road_secondary": "#A3752B",
+  "road_tertiary": "#8B5E3C",
+  "road_residential": "#2F2B23",
+  "road_default": "#A3752B",
+  "route": "#22D3EE"
+}

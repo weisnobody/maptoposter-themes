@@ -1,0 +1,16 @@
+{
+  "name": "Deep Ocean",
+  "description": "Dark navy depths and teal currents",
+  "bg": "#082F49",
+  "text": "#E0F2FE",
+  "gradient_color": "#082F49",
+  "water": "#0C4A6E",
+  "parks": "#075985",
+  "road_motorway": "#0EA5E9",
+  "road_primary": "#38BDF8",
+  "road_secondary": "#7DD3FC",
+  "road_tertiary": "#BAE6FD",
+  "road_residential": "#0C4A6E",
+  "road_default": "#38BDF8",
+  "route": "#FACC15"
+}

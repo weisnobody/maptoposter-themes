@@ -1,0 +1,16 @@
+{
+    "name": "Bubblegum",
+    "description": "Bubble Gum Inspired",
+    "bg": "#FFF5F8",
+    "text": "#592E38",
+    "gradient_color": "#FFF5F8",
+    "water": "#EBE3F0",
+    "parks": "#FCE4EC",
+    "road_motorway": "#D81B60",
+    "road_primary": "#880E4F",
+    "road_secondary": "#880E4F",
+    "road_tertiary": "#AD1457",
+    "road_residential": "#AD1457",
+    "road_default": "#AD1457",
+    "rail_default": "#C2185B"
+}
