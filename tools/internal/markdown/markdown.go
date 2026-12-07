@@ -22,7 +22,9 @@ func Run(opts utilities.Options, cat utilities.Catalog, out, errOut io.Writer) e
 	}
 	primary := utilities.NormalizeCity(opts.City)
 	var b strings.Builder
-	b.WriteString(`# Example Posters From Themes #\n\nExamples of poster outputs for the themes in this collection
+	b.WriteString(`# Example Posters From Themes #
+
+Examples of poster outputs for the themes in this collection
 
 ## Examples
 
@@ -75,7 +77,7 @@ Images shown in this table are low quality versions. Click the image for a stand
 		fmt.Fprintf(&b, "  - `%s`\n", c)
 	}
 
-	fmt.Fprintf(&b, `* Updated: %s\n`, time.Now().Format("2006/01/02 15:04:05 MST"))
+	fmt.Fprintf(&b, "* Updated: %s\n", time.Now().Format("2006/01/02 15:04:05 MST"))
 
 	return os.WriteFile(path, []byte(b.String()), 0644)
 }
