@@ -22,12 +22,7 @@ func Run(opts utilities.Options, cat utilities.Catalog, out, errOut io.Writer) e
 	}
 	primary := utilities.NormalizeCity(opts.City)
 	var b strings.Builder
-	b.WriteString(`<style scoped>
-table {
-  font-size: .9em;
-}
-</style>
-# Example Posters From Themes #\n\nExamples of poster outputs for the themes in this collection
+	b.WriteString(`# Example Posters From Themes #\n\nExamples of poster outputs for the themes in this collection
 
 ## Examples
 
