@@ -275,3 +275,7 @@ The Go module is `m2p-themes`. Application entry points live under `cmd/`; reusa
 - `unrecognized source filename`: rename the source file to match the Go or Python naming conventions above.
 - `--jpg requested but no Chrome/Chromium executable was found`: install Chrome/Chromium or set one of the browser-path environment variables.
 
+
+## AI/LLM Use
+
+* Codex was used at times during development of this code

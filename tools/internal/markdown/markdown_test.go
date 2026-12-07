@@ -42,6 +42,15 @@ func TestRunMarkdownWritesDeterministicContent(t *testing.T) {
 	}
 	opts := utilities.Options{City: "Copenhagen", Themes: themes, OutputDir: output, MarkdownFile: "EXAMPLES.md"}
 	cat := markdownCatalog()
+	cat.Cities = map[string]string{"amsterdam": "amsterdam", "london": "london"}
+	for _, city := range []string{"london", "amsterdam"} {
+		for _, program := range []string{"python", "go"} {
+			cat.Images[utilities.ImageKey(city, "dark", program, "standard")] = utilities.Image{
+				City: city, Theme: "dark", Program: program, Quality: "standard",
+				Path: filepath.Join("images", program, "standard", city+"-dark.png"),
+			}
+		}
+	}
 	for key, image := range cat.Images {
 		image.Path = filepath.Join(root, image.Path)
 		cat.Images[key] = image
@@ -59,6 +68,20 @@ func TestRunMarkdownWritesDeterministicContent(t *testing.T) {
 		if !strings.Contains(text, want) {
 			t.Errorf("markdown missing %q", want)
 		}
+	}
+	for _, want := range []string{
+		"* Amsterdam: [Python](../images/python/standard/amsterdam-dark.png) \\| [Go](../images/go/standard/amsterdam-dark.png)",
+		"* London: [Python](../images/python/standard/london-dark.png) \\| [Go](../images/go/standard/london-dark.png)",
+	} {
+		if !strings.Contains(text, want) {
+			t.Errorf("markdown missing additional-city bullet %q", want)
+		}
+	}
+	if strings.Index(text, "* Amsterdam:") > strings.Index(text, "* London:") {
+		t.Fatal("additional cities are not sorted")
+	}
+	if strings.Index(text, "* Copenhagen:") > strings.Index(text, "* Amsterdam:") {
+		t.Fatal("additional-city bullets are not after primary city")
 	}
 	if strings.Index(text, "dark.json") > strings.Index(text, "light.json") {
 		t.Fatal("theme rows are not sorted")
